@@ -1,0 +1,46 @@
+> They allow us to pass data type as parameter.
+
+E.g.:
+
+template<typename T>
+class Node{
+    T val;  // value of T is passed at compile time
+    Node* next;
+}
+
+At compile time: 
+> Node<int> node1;
+> Node<char> node2; 
+
+
+>> STL : Standard Template Library
+> Set of template classes for implementing commonly used data structures and functions.
+
+> It has 3 major components:
+1. containers 
+2. Iterators
+3. Algorithms
+
+
+Container: Objects Used to hold data of same type 
+e.g. Vector -> class that defines a dynamic array
+     list -> class for doubly linked list
+     map -> used to store unique key-value pairs 
+     set -> used to store unique values 
+
+
+Iterators: used to iterate/traverse the container 
+> pointer like entites 
+e.g. vector<int> = {1,2,3,4,5} 
+
+vector<int> :: iterator itr; 
+itr.begin() = 1
+ 
+
+Algorithms: functions that are used to manipulate data in the containers  
+e.g. sort() --> e.g. sort(v.begin(),v.end())
+     min()
+     max() 
+
+
+>> Check out cplusplus.com for reference
